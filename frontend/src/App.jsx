@@ -2,7 +2,7 @@ import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 //import Cliente from '../public/Cliente';
 import Admin from './admin.jsx';
 import Cliente from './cliente.jsx';
-import HomePage from './HomePage.jsx';
+import HomePage from './homepage.jsx';
 import ProdutosAdmin from './ProdutosAdmin.jsx';
 
 function App() {
